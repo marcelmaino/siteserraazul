@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pacotes de Viagem — Serra Azul Turismo</title>
+  <meta name="description" content="Os melhores pacotes de viagem para lojistas. Roteiros adaptáveis para grupos familiares, casais e singles. Saídas de Marau, Santa Rosa, Passo Fundo e Caxias." />
+  <link rel="icon" href="../assets/images/logo.png" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,typography,aspect-ratio"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { deep:'#0A2540', ocean:'#0E3A6A', azure:'#1F7AE0', sky:'#4DB6F0', mist:'#BFE3FA', foam:'#EAF5FC', sand:'#F4B73E', sunset:'#F2785C', ink:'#0A0E1A', stone:'#5B6677', cloud:'#E6EAF2' },
+      fontFamily: { display:['"Plus Jakarta Sans"','Inter','sans-serif'], sans:['Inter','sans-serif'] }
+    }}}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <style>
+    .filter-btn {
+      padding: 10px 20px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--color-stone);
+      background: transparent;
+      border: 1.5px solid var(--color-cloud);
+      cursor: pointer;
+      transition: all 0.25s ease;
+      white-space: nowrap;
+    }
+    .filter-btn:hover { border-color: var(--color-azure); color: var(--color-azure); }
+    .filter-btn.active {
+      background: var(--color-deep);
+      color: white;
+      border-color: var(--color-deep);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased">
+
+  <header class="site-header scrolled">
+    <div class="container-x flex items-center justify-between gap-6">
+      <a href="../index.html" class="flex items-center gap-3">
+        <img src="../assets/images/logo.png" alt="" class="h-16 w-auto rounded-md bg-white/0 p-1" />
+        <div class="hidden"><div class="logo-text">Serra Azul</div><div class="logo-sub">Turismo · desde 1995</div></div>
+      </a>
+      <nav class="hidden lg:flex items-center gap-1">
+        <a href="../index.html" class="nav-link">Início</a>
+        <a href="institucional.html" class="nav-link">Quem Somos</a>
+        <a href="frota.html" class="nav-link">Frota</a>
+        <a href="viagens.html" class="nav-link active">Pacotes</a>
+        <a href="renovacoes.html" class="nav-link">Renovação</a>
+        <a href="contato.html" class="nav-link">Contato</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="https://wa.me/5554991152896" target="_blank" class="btn btn-sand hidden md:inline-flex"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2.5c-5.27 0-9.55 4.28-9.55 9.55 0 1.68.44 3.32 1.27 4.77L2.5 21.5l4.81-1.26a9.5 9.5 0 0 0 4.73 1.25h.01c5.27 0 9.55-4.28 9.55-9.55s-4.28-9.55-9.56-9.44Z"/></svg><span>Fale conosco</span></a>
+        <button data-menu-toggle class="lg:hidden p-2 text-deep"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="17" x2="21" y2="17"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-menu">
+    <a href="../index.html" class="nav-link">Início</a>
+    <a href="institucional.html" class="nav-link">Quem Somos</a>
+    <a href="frota.html" class="nav-link">Frota</a>
+    <a href="viagens.html" class="nav-link">Pacotes</a>
+    <a href="renovacoes.html" class="nav-link">Renovação</a>
+    <a href="contato.html" class="nav-link">Contato</a>
+  </div>
+
+  <section class="relative bg-deep text-white pt-40 pb-24 overflow-hidden">
+    <div class="absolute inset-0 opacity-30">
+      <img src="https://images.unsplash.com/photo-1500835556837-99ac94a94552?auto=format&fit=crop&w=2000&q=80" alt="" class="w-full h-full object-cover"/>
+      <div class="absolute inset-0 bg-gradient-to-b from-deep/80 via-deep/85 to-deep"></div>
+    </div>
+    <div class="container-x relative">
+      <nav class="text-sm text-white/60 mb-6"><a href="../index.html" class="hover:text-white">Início</a><span class="mx-2">/</span><span class="text-white">Pacotes</span></nav>
+      <span class="hero-eyebrow"><span class="dot"></span>Pacotes para lojistas</span>
+      <h1 class="hero-headline mt-6 max-w-4xl" data-split>
+        Diversidade de roteiros para cada jeito de viajar.
+      </h1>
+      <p class="hero-sub mt-6 text-white/80">
+        Temos os melhores pacotes para lojistas. Pacotes para grupos familiares,
+        casais, singles e turismo de compras — todos com a estrutura Serra Azul.
+      </p>
+    </div>
+  </section>
+
+  <!-- FILTROS + PACOTES -->
+  <section class="py-16 lg:py-24 bg-foam">
+    <div class="container-x" data-filter-root>
+
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6 mb-12">
+        <div>
+          <span class="section-eyebrow">Encontre seu pacote</span>
+          <h2 class="text-3xl lg:text-4xl font-display font-extrabold text-deep">Filtre por agência de saída</h2>
+        </div>
+        <div class="flex flex-wrap gap-2 overflow-x-auto pb-2">
+          <button data-filter="all" class="filter-btn active">Todos</button>
+          <button data-filter="caxias" class="filter-btn">Caxias do Sul</button>
+          <button data-filter="marau" class="filter-btn">Marau / Santa Rosa</button>
+          <button data-filter="passo-fundo" class="filter-btn">Passo Fundo</button>
+          <button data-filter="lazer" class="filter-btn">Lazer</button>
+          <button data-filter="compras" class="filter-btn">Compras</button>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Pacote 1 -->
+        <article class="pacote-card" data-filter-item data-cats="marau,passo-fundo,compras">
+          <a href="pacote.html" class="pacote-card-media">
+            <img src="../assets/images/tremdospampas.jpg" alt="" loading="lazy" />
+            <span class="pacote-card-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>3 dias</span>
+          </a>
+          <div class="pacote-card-body">
+            <span class="text-xs uppercase tracking-widest text-azure font-semibold">Saída · 20/11/2026 · Marau / Passo Fundo</span>
+            <h3 class="pacote-card-title">Trem dos Pampas e compras em Rivera</h3>
+            <p class="text-stone text-sm">Trem ferroviário, vinícolas, free shops do Uruguai e muita tradição gaúcha.</p>
+            <div class="pacote-card-meta">
+              <div class="pacote-card-price"><small>A partir de</small><span class="value">R$ 949</span></div>
+              <a href="pacote.html" class="btn btn-outline" style="padding:10px 18px;font-size:13px;">Saiba mais</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Pacote 2 -->
+        <article class="pacote-card" data-filter-item data-cats="marau,passo-fundo,lazer">
+          <a href="pacote.html" class="pacote-card-media">
+            <img src="../assets/images/festiqueijo.jpg" alt="" loading="lazy" />
+            <span class="pacote-card-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>1 dia</span>
+          </a>
+          <div class="pacote-card-body">
+            <span class="text-xs uppercase tracking-widest text-azure font-semibold">Saída · 11/07/2026 · Passo Fundo / Marau</span>
+            <h3 class="pacote-card-title">Festiqueijo · Bento Gonçalves</h3>
+            <p class="text-stone text-sm">Mais de 40 tipos de queijos, vinhos, música ao vivo, Tramontina e Vinícola Aurora.</p>
+            <div class="pacote-card-meta">
+              <div class="pacote-card-price"><small>A partir de</small><span class="value">R$ 450</span></div>
+              <a href="pacote.html" class="btn btn-outline" style="padding:10px 18px;font-size:13px;">Saiba mais</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Pacote 3 -->
+        <article class="pacote-card" data-filter-item data-cats="caxias,lazer">
+          <a href="pacote.html" class="pacote-card-media">
+            <img src="../assets/images/cataratas.jpg" alt="" loading="lazy" />
+            <span class="pacote-card-badge">5 dias</span>
+          </a>
+          <div class="pacote-card-body">
+            <span class="text-xs uppercase tracking-widest text-azure font-semibold">Saída · 15/08/2026 · Caxias do Sul</span>
+            <h3 class="pacote-card-title">Cataratas do Iguaçu</h3>
+            <p class="text-stone text-sm">Foz do Iguaçu, Itaipu, Marco das Três Fronteiras e Ciudad del Este.</p>
+            <div class="pacote-card-meta">
+              <div class="pacote-card-price"><small>A partir de</small><span class="value">R$ 1.890</span></div>
+              <a href="pacote.html" class="btn btn-outline" style="padding:10px 18px;font-size:13px;">Saiba mais</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Pacote 4 -->
+        <article class="pacote-card" data-filter-item data-cats="caxias,marau,compras">
+          <a href="pacote.html" class="pacote-card-media">
+            <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1200&q=80" alt="" loading="lazy" />
+            <span class="pacote-card-badge">2 dias</span>
+          </a>
+          <div class="pacote-card-body">
+            <span class="text-xs uppercase tracking-widest text-azure font-semibold">Saída · 03/10/2026 · Caxias / Marau</span>
+            <h3 class="pacote-card-title">Compras em São Paulo · 25 de Março</h3>
+            <p class="text-stone text-sm">Brás, 25 de Março, Bom Retiro e Mercadão. Ideal para lojistas.</p>
+            <div class="pacote-card-meta">
+              <div class="pacote-card-price"><small>A partir de</small><span class="value">R$ 1.200</span></div>
+              <a href="pacote.html" class="btn btn-outline" style="padding:10px 18px;font-size:13px;">Saiba mais</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Pacote 5 -->
+        <article class="pacote-card" data-filter-item data-cats="marau,lazer">
+          <a href="pacote.html" class="pacote-card-media">
+            <img src="../assets/images/gramado.jpg" alt="" loading="lazy" />
+            <span class="pacote-card-badge">2 dias</span>
+          </a>
+          <div class="pacote-card-body">
+            <span class="text-xs uppercase tracking-widest text-azure font-semibold">Saída · 22/05/2026 · Marau</span>
+            <h3 class="pacote-card-title">Gramado e Canela · Inverno Mágico</h3>
+            <p class="text-stone text-sm">Mini Mundo, Snowland, Rua Coberta e gastronomia da serra gaúcha.</p>
+            <div class="pacote-card-meta">
+              <div class="pacote-card-price"><small>A partir de</small><span class="value">R$ 780</span></div>
+              <a href="pacote.html" class="btn btn-outline" style="padding:10px 18px;font-size:13px;">Saiba mais</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Pacote 6 -->
+        <article class="pacote-card" data-filter-item data-cats="caxias,passo-fundo,lazer">
+          <a href="pacote.html" class="pacote-card-media">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80" alt="" loading="lazy" />
+            <span class="pacote-card-badge">7 dias</span>
+          </a>
+          <div class="pacote-card-body">
+            <span class="text-xs uppercase tracking-widest text-azure font-semibold">Saída · 10/12/2026 · Caxias / Passo Fundo</span>
+            <h3 class="pacote-card-title">Litoral Catarinense · Praias do Norte</h3>
+            <p class="text-stone text-sm">Bombinhas, Balneário Camboriú e Beto Carrero World. Diversão para a família toda.</p>
+            <div class="pacote-card-meta">
+              <div class="pacote-card-price"><small>A partir de</small><span class="value">R$ 2.350</span></div>
+              <a href="pacote.html" class="btn btn-outline" style="padding:10px 18px;font-size:13px;">Saiba mais</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="text-center text-sm text-stone mt-12">Não encontrou seu destino? <a href="contato.html" class="text-azure font-semibold">Fale com nossa equipe</a> para um roteiro personalizado.</p>
+    </div>
+  </section>
+
+  <!-- POR QUE ESCOLHER -->
+  <section class="py-24 lg:py-32 bg-white">
+    <div class="container-x">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="section-eyebrow" data-anim="fade-up">Por que viajar conosco</span>
+        <h2 class="section-title" data-anim="fade-up">Sua viagem, do começo ao <span class="accent">fim</span>.</h2>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6" data-anim="stagger">
+        <div class="bento-card" data-anim-child>
+          <div class="icon-circle"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9h18M9 21V9M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg></div>
+          <div class="mt-8"><h3 class="text-xl font-display font-bold mb-3">Ônibus leito-leito</h3><p class="text-sm text-stone">Viaje dormindo bem desde a saída.</p></div>
+        </div>
+        <div class="bento-card feature" data-anim-child>
+          <div class="icon-circle"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+          <div class="mt-8"><h3 class="text-xl font-display font-bold mb-3">Roteiros equilibrados</h3><p class="text-sm text-white/70">Cultura, lazer e compras na medida certa.</p></div>
+        </div>
+        <div class="bento-card" data-anim-child>
+          <div class="icon-circle"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+          <div class="mt-8"><h3 class="text-xl font-display font-bold mb-3">Guias experientes</h3><p class="text-sm text-stone">Profissionais que conhecem cada destino.</p></div>
+        </div>
+        <div class="bento-card" data-anim-child>
+          <div class="icon-circle"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+          <div class="mt-8"><h3 class="text-xl font-display font-bold mb-3">Custo-benefício</h3><p class="text-sm text-stone">Tudo incluso por preços imbatíveis.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 bg-gradient-serra text-white">
+    <div class="container-x text-center">
+      <h2 class="section-title text-white" style="color:white;" data-anim="fade-up">Quer um roteiro<br/>exclusivo para seu grupo?</h2>
+      <p class="text-white/80 text-lg mt-6 max-w-xl mx-auto" data-anim="fade-up">Montamos pacotes personalizados para empresas, grupos e associações.</p>
+      <div class="flex flex-wrap gap-4 justify-center mt-10" data-anim="fade-up">
+        <a href="contato.html" class="btn btn-sand">Solicitar orçamento</a>
+        <a href="https://wa.me/5554991152896" target="_blank" class="btn btn-ghost">WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container-x">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+        <div>
+          <a href="../index.html" class="flex items-center gap-3 mb-6">
+            <img src="../assets/images/logo.png" alt="" class="h-16 w-auto rounded-md bg-white/0 p-1" />
+            <div class="hidden">
+              <div class="text-white font-display font-extrabold text-lg leading-none">Serra Azul</div>
+              <div class="text-xs uppercase tracking-widest text-sky mt-1">Turismo · 1995</div>
+            </div>
+          </a>
+          <p class="text-sm text-white/60">Há 30 anos transportando histórias com conforto e segurança pelo Sul do Brasil.</p>
+        </div>
+        <div><h4>Navegação</h4><ul class="space-y-3 text-sm"><li><a href="../index.html">Início</a></li><li><a href="institucional.html">Quem Somos</a></li><li><a href="frota.html">Frota</a></li><li><a href="viagens.html">Pacotes</a></li><li><a href="renovacoes.html">Renovação</a></li><li><a href="contato.html">Contato</a></li></ul></div>
+        <div><h4>Contato</h4><ul class="space-y-3 text-sm"><li>Rua Perimetral, 1420<br/>Marau/RS</li><li><a href="tel:+555433711500">(54) 3371-1500</a></li><li><a href="mailto:sac@serraazul.tur.br">sac@serraazul.tur.br</a></li></ul></div>
+        <div><h4>Legal</h4><ul class="space-y-3 text-sm"><li><a href="privacidade.html">Política de Privacidade</a></li><li><a href="cookies.html">Política de Cookies</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><div>© <span id="year"></span> Serra Azul Turismo · Todos os direitos reservados</div><div>CNPJ · Marau / RS</div></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5554991152896" target="_blank" class="whatsapp-fab"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2.5c-5.27 0-9.55 4.28-9.55 9.55 0 1.68.44 3.32 1.27 4.77L2.5 21.5l4.81-1.26a9.5 9.5 0 0 0 4.73 1.25h.01c5.27 0 9.55-4.28 9.55-9.55s-4.28-9.55-9.56-9.44Z"/></svg></a>
+
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

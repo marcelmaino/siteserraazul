@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Conheça nossa Frota — Serra Azul Turismo</title>
+  <meta name="description" content="Frota moderna de ônibus, micro-ônibus e vans para fretamento, viagens e transporte empresarial. 9 ônibus e 20 vans servindo o Rio Grande do Sul." />
+  <link rel="icon" href="../assets/images/logo.png" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,typography,aspect-ratio"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { deep:'#0A2540', ocean:'#0E3A6A', azure:'#1F7AE0', sky:'#4DB6F0', mist:'#BFE3FA', foam:'#EAF5FC', sand:'#F4B73E', sunset:'#F2785C', ink:'#0A0E1A', stone:'#5B6677', cloud:'#E6EAF2' },
+      fontFamily: { display:['"Plus Jakarta Sans"','Inter','sans-serif'], sans:['Inter','sans-serif'] }
+    }}}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body class="font-sans antialiased">
+
+  <header class="site-header scrolled">
+    <div class="container-x flex items-center justify-between gap-6">
+      <a href="../index.html" class="flex items-center gap-3">
+        <img src="../assets/images/logo.png" alt="" class="h-16 w-auto rounded-md bg-white/0 p-1" />
+        <div class="hidden"><div class="logo-text">Serra Azul</div><div class="logo-sub">Turismo · desde 1995</div></div>
+      </a>
+      <nav class="hidden lg:flex items-center gap-1">
+        <a href="../index.html" class="nav-link">Início</a>
+        <a href="institucional.html" class="nav-link">Quem Somos</a>
+        <a href="frota.html" class="nav-link active">Frota</a>
+        <a href="viagens.html" class="nav-link">Pacotes</a>
+        <a href="renovacoes.html" class="nav-link">Renovação</a>
+        <a href="contato.html" class="nav-link">Contato</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="https://wa.me/5554991152896" target="_blank" class="btn btn-sand hidden md:inline-flex"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2.5c-5.27 0-9.55 4.28-9.55 9.55 0 1.68.44 3.32 1.27 4.77L2.5 21.5l4.81-1.26a9.5 9.5 0 0 0 4.73 1.25h.01c5.27 0 9.55-4.28 9.55-9.55s-4.28-9.55-9.56-9.44Z"/></svg><span>Fale conosco</span></a>
+        <button data-menu-toggle class="lg:hidden p-2 text-deep"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="17" x2="21" y2="17"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-menu">
+    <a href="../index.html" class="nav-link">Início</a>
+    <a href="institucional.html" class="nav-link">Quem Somos</a>
+    <a href="frota.html" class="nav-link">Frota</a>
+    <a href="viagens.html" class="nav-link">Pacotes</a>
+    <a href="renovacoes.html" class="nav-link">Renovação</a>
+    <a href="contato.html" class="nav-link">Contato</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="relative bg-deep text-white pt-40 pb-24 overflow-hidden">
+    <div class="absolute inset-0 opacity-30">
+      <img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=2000&q=80" alt="" class="w-full h-full object-cover"/>
+      <div class="absolute inset-0 bg-gradient-to-b from-deep/85 via-deep/90 to-deep"></div>
+    </div>
+    <div class="container-x relative">
+      <nav class="text-sm text-white/60 mb-6">
+        <a href="../index.html" class="hover:text-white">Início</a><span class="mx-2">/</span><span class="text-white">Frota</span>
+      </nav>
+      <span class="hero-eyebrow"><span class="dot"></span>Frota Serra Azul</span>
+      <h1 class="hero-headline mt-6 max-w-4xl" data-split>
+        Cada viagem merece o melhor veículo.
+      </h1>
+      <p class="hero-sub mt-6 text-white/80">
+        9 ônibus de última geração e 20 vans, com manutenção rigorosa, tecnologia
+        embarcada e total foco em conforto e segurança.
+      </p>
+    </div>
+  </section>
+
+  <!-- TIPOS DE VEÍCULOS -->
+  <section class="py-24 lg:py-32 bg-white">
+    <div class="container-x">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <span class="section-eyebrow" data-anim="fade-up">Tipos de veículo</span>
+        <h2 class="section-title" data-anim="fade-up">A frota certa para <span class="accent">cada missão</span>.</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" data-anim="stagger">
+        <!-- Ônibus Leito -->
+        <article class="pacote-card" data-anim-child>
+          <div class="pacote-card-media">
+            <img src="../assets/images/leito.jpg"" alt="" />
+            <span class="pacote-card-badge">Premium</span>
+          </div>
+          <div class="pacote-card-body">
+            <h3 class="pacote-card-title">Ônibus Leito-Leito</h3>
+            <p class="text-stone text-sm">Poltronas reclináveis para viagens longas. Ar-condicionado, banheiro, frigobar, monitores e descanso de pernas.</p>
+            <ul class="text-sm space-y-2 text-stone mt-4">
+              <li class="flex gap-2 items-center"><span class="w-1.5 h-1.5 bg-azure rounded-full"></span>Capacidade: até 42 passageiros</li>
+              <li class="flex gap-2 items-center"><span class="w-1.5 h-1.5 bg-azure rounded-full"></span>Ideal para viagens longas</li>
+              <li class="flex gap-2 items-center"><span class="w-1.5 h-1.5 bg-azure rounded-full"></span>Wi-Fi e tomadas USB</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Ônibus Executivo -->
+        <article class="pacote-card" data-anim-child>
+          <div class="pacote-card-media">
+            <img src="../assets/images/leitocama.jpg" alt="" />
+            <span class="pacote-card-badge">Leito Cama</span>
+          </div>
+          <div class="pacote-card-body">
+            <h3 class="pacote-card-title">Ônibus Leito Cama</h3>
+            <p class="text-stone text-sm">Conforto e versatilidade para viagens médias, fretamento e turismo de compras.</p>
+            <ul class="text-sm space-y-2 text-stone mt-4">
+              <li class="flex gap-2 items-center"><span class="w-1.5 h-1.5 bg-azure rounded-full"></span>Capacidade: até 46 passageiros</li>
+              <li class="flex gap-2 items-center"><span class="w-1.5 h-1.5 bg-azure rounded-full"></span>Ar-condicionado e banheiro</li>
+              <li class="flex gap-2 items-center"><span class="w-1.5 h-1.5 bg-azure rounded-full"></span>Excelente custo-benefício</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Micro-ônibus -->
+        <article class="pacote-card" data-anim-child>
+          <div class="pacote-card-media">
+            <img src="../assets/images/micro.jpg" alt="" />
+            <span class="pacote-card-badge">Médio porte</span>
+          </div>
+          <div class="pacote-card-body">
+            <h3 class="pacote-card-title">Micro-ônibus</h3>
+            <p class="text-stone text-sm">Para grupos menores, ideal para excursões corporativas e cidades com acessos restritos.</p>
+            <ul class="text-sm space-y-2 text-stone mt-4">
+              <li class="flex gap-2 items-center"><span class="w-1.5 h-1.5 bg-azure rounded-full"></span>Capacidade: até 28 passageiros</li>
+              <li class="flex gap-2 items-center"><span class="w-1.5 h-1.5 bg-azure rounded-full"></span>Manobrabilidade urbana</li>
+              <li class="flex gap-2 items-center"><span class="w-1.5 h-1.5 bg-azure rounded-full"></span>Ar-condicionado</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Van Executiva -->
+        <article class="pacote-card" data-anim-child>
+          <div class="pacote-card-media">
+            <img src="../assets/images/van.jpg" alt="" />
+            <span class="pacote-card-badge">Corporativo</span>
+          </div>
+          <div class="pacote-card-body">
+            <h3 class="pacote-card-title">Van Executiva</h3>
+            <p class="text-stone text-sm">Mobilidade ágil para transporte corporativo, fretamento curto e traslados.</p>
+            <ul class="text-sm space-y-2 text-stone mt-4">
+              <li class="flex gap-2 items-center"><span class="w-1.5 h-1.5 bg-azure rounded-full"></span>Capacidade: até 16 passageiros</li>
+              <li class="flex gap-2 items-center"><span class="w-1.5 h-1.5 bg-azure rounded-full"></span>20 unidades disponíveis</li>
+              <li class="flex gap-2 items-center"><span class="w-1.5 h-1.5 bg-azure rounded-full"></span>Ideal para colaboradores</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Ônibus Turismo -->
+        <article class="pacote-card" data-anim-child>
+          <div class="pacote-card-media">
+            <img src="../assets/images/turismo.jpg" alt="" />
+            <span class="pacote-card-badge">Turismo</span>
+          </div>
+          <div class="pacote-card-body">
+            <h3 class="pacote-card-title">Ônibus Turismo</h3>
+            <p class="text-stone text-sm">Estrutura completa para excursões com guia, com poltronas semi-leito e monitor.</p>
+            <ul class="text-sm space-y-2 text-stone mt-4">
+              <li class="flex gap-2 items-center"><span class="w-1.5 h-1.5 bg-azure rounded-full"></span>Capacidade: até 50 passageiros</li>
+              <li class="flex gap-2 items-center"><span class="w-1.5 h-1.5 bg-azure rounded-full"></span>Monitor de bordo</li>
+              <li class="flex gap-2 items-center"><span class="w-1.5 h-1.5 bg-azure rounded-full"></span>Bagageiro amplo</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Card destaque -->
+        <article class="bento-card feature" data-anim-child>
+          <div class="icon-circle">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9h18M9 21V9M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg>
+          </div>
+          <div>
+            <h3 class="text-2xl font-display font-bold text-white mb-4">Sua viagem em nossa frota</h3>
+            <p class="text-white/70 text-sm mb-6">Solicite um orçamento e descubra qual veículo se encaixa melhor no seu projeto.</p>
+            <a href="contato.html" class="btn btn-sand">Solicitar orçamento</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INFRA / RENOVAÇÃO -->
+  <section class="py-24 lg:py-32 bg-foam">
+    <div class="container-x">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <div data-parallax-container class="aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl" data-anim="fade-up">
+          <img src="https://images.unsplash.com/photo-1530021232320-687d8e3dba54?auto=format&fit=crop&w=1400&q=80" alt="" class="parallax-img" data-parallax />
+        </div>
+        <div>
+          <span class="section-eyebrow" data-anim="fade-up">Manutenção & Renovação</span>
+          <h2 class="section-title mb-6" data-anim="fade-up">Cuidado em cada<br/><span class="accent">detalhe técnico</span>.</h2>
+          <p class="text-stone text-lg mb-8" data-anim="fade-up">
+            Nossa frota passa por manutenção preventiva e renovação periódica para
+            garantir viagens cada vez mais seguras, confortáveis e sustentáveis.
+          </p>
+          <div class="space-y-4 mb-10" data-anim="stagger">
+            <div class="flex gap-4 items-start" data-anim-child>
+              <div class="w-10 h-10 rounded-full bg-azure/10 text-azure flex items-center justify-center flex-shrink-0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+              <div><h4 class="font-semibold text-deep">Vistorias periódicas</h4><p class="text-sm text-stone">Conformidade total com a legislação e normas técnicas.</p></div>
+            </div>
+            <div class="flex gap-4 items-start" data-anim-child>
+              <div class="w-10 h-10 rounded-full bg-azure/10 text-azure flex items-center justify-center flex-shrink-0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+              <div><h4 class="font-semibold text-deep">Equipe técnica especializada</h4><p class="text-sm text-stone">Mecânicos e engenheiros dedicados à nossa frota.</p></div>
+            </div>
+            <div class="flex gap-4 items-start" data-anim-child>
+              <div class="w-10 h-10 rounded-full bg-azure/10 text-azure flex items-center justify-center flex-shrink-0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+              <div><h4 class="font-semibold text-deep">Renovação contínua</h4><p class="text-sm text-stone">Investimos constantemente em veículos novos.</p></div>
+            </div>
+          </div>
+          <a href="renovacoes.html" class="btn btn-dark">Conheça nossa renovação<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-24 bg-gradient-serra text-white">
+    <div class="container-x text-center">
+      <h2 class="section-title text-white" style="color:white;" data-anim="fade-up">Pronto para reservar<br/>seu próximo trajeto?</h2>
+      <div class="flex flex-wrap gap-4 justify-center mt-10" data-anim="fade-up">
+        <a href="contato.html" class="btn btn-sand">Solicitar orçamento</a>
+        <a href="https://wa.me/5554991152896" target="_blank" class="btn btn-ghost">WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container-x">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+        <div>
+          <a href="../index.html" class="flex items-center gap-3 mb-6">
+            <img src="../assets/images/logo.png" alt="" class="h-16 w-auto rounded-md bg-white/0 p-1" />
+            <div class="hidden">
+              <div class="text-white font-display font-extrabold text-lg leading-none">Serra Azul</div>
+              <div class="text-xs uppercase tracking-widest text-sky mt-1">Turismo · 1995</div>
+            </div>
+          </a>
+          <p class="text-sm text-white/60">Há 30 anos transportando histórias com conforto e segurança pelo Sul do Brasil.</p>
+        </div>
+        <div><h4>Navegação</h4><ul class="space-y-3 text-sm"><li><a href="../index.html">Início</a></li><li><a href="institucional.html">Quem Somos</a></li><li><a href="frota.html">Frota</a></li><li><a href="viagens.html">Pacotes</a></li><li><a href="renovacoes.html">Renovação</a></li><li><a href="contato.html">Contato</a></li></ul></div>
+        <div><h4>Contato</h4><ul class="space-y-3 text-sm"><li>Rua Perimetral, 1420<br/>Marau/RS</li><li><a href="tel:+555433711500">(54) 3371-1500</a></li><li><a href="mailto:sac@serraazul.tur.br">sac@serraazul.tur.br</a></li></ul></div>
+        <div><h4>Legal</h4><ul class="space-y-3 text-sm"><li><a href="privacidade.html">Política de Privacidade</a></li><li><a href="cookies.html">Política de Cookies</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><div>© <span id="year"></span> Serra Azul Turismo · Todos os direitos reservados</div><div>CNPJ · Marau / RS</div></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5554991152896" target="_blank" class="whatsapp-fab"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2.5c-5.27 0-9.55 4.28-9.55 9.55 0 1.68.44 3.32 1.27 4.77L2.5 21.5l4.81-1.26a9.5 9.5 0 0 0 4.73 1.25h.01c5.27 0 9.55-4.28 9.55-9.55s-4.28-9.55-9.56-9.44Z"/></svg></a>
+
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
